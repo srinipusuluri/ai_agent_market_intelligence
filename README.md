@@ -178,3 +178,9 @@ No license is currently specified in this repository. Unless a license is added,
 ---
 
 **Agent Atlas** · AI agent and technology market intelligence · Curated research edition, November 2026
+
+---
+
+## 📬 Connect with me
+
+Suggestions, questions or job opportunities? Reach me on LinkedIn: **[Srinivasa Pusuluri](https://www.linkedin.com/in/pusulurisrinivasa/)**
